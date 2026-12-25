@@ -1,0 +1,19 @@
+story_id,stakeholder,transcript_file,line
+US01,مسئول امنیت,transcripts/security.md,45
+US02,مدیر درمانگاه,transcripts/customer.md,46
+US02,پزشک عمومی,transcripts/doctor.md,45
+US03,مدیر درمانگاه,transcripts/customer.md,47
+US04,مدیر درمانگاه,transcripts/customer.md,47
+US05,مدیر درمانگاه,transcripts/customer.md,62
+US06,مدیر درمانگاه,transcripts/customer.md,48
+US06,مدیر درمانگاه,transcripts/customer.md,63
+US06,مسئول امنیت,transcripts/security.md,53
+US06,مسئول امنیت,transcripts/security.md,61
+US07,پزشک عمومی,transcripts/doctor.md,44
+US07,پزشک عمومی,transcripts/doctor.md,46
+US07,پزشک عمومی,transcripts/doctor.md,62
+US08,پزشک عمومی,transcripts/doctor.md,53
+US08,پزشک عمومی,transcripts/doctor.md,61
+US09,مدیر درمانگاه,transcripts/customer.md,55
+US09,پزشک عمومی,transcripts/doctor.md,54
+US10,مسئول امنیت,transcripts/security.md,47
